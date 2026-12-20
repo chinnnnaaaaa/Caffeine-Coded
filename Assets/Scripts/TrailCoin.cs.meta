@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: c538231ae04a4c043958a2006b15bf86
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - coinSparkle: {fileID: 1881225012150841071, guid: 72a80f73b116c7b478a92f72b22480be, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
